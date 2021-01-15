@@ -1,6 +1,10 @@
 # Installation
 
+_TODO_
+
 # Fonctionnement
+
+_TODO_
 
 # Développement
 
