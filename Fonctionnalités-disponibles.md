@@ -1,4 +1,4 @@
-#Pour tout le monde
+# Pour tout le monde
 
 ## Créer un personnage 
 
@@ -8,7 +8,7 @@
 
 ## Passer en dark/light mode
 
-#Pour le MJ
+# Pour le MJ
 
 ## Configurer l'aventure
 
