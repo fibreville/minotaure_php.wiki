@@ -1,3 +1,7 @@
+# Résumé vidéo des fonctionnalités
+
+[![Voir la vidéo sur youtube](https://img.youtube.com/vi/XGU3_dczcNE/mqdefault.jpg)](https://youtu.be/XGU3_dczcNE)
+
 # Pour tout le monde
 
 ## Créer un personnage 
