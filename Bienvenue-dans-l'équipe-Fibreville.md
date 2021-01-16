@@ -3,7 +3,7 @@
 _TODO_
 
 # Fonctionnement
-[Découvrez le détails des fonctionnalités](https://github.com/fibreville/atrpg/wiki/Fonctionnalit%C3%A9s-disponibles)
+[Découvrez le détail des fonctionnalités](https://github.com/fibreville/atrpg/wiki/Fonctionnalit%C3%A9s-disponibles)
 
 # Développement
 
