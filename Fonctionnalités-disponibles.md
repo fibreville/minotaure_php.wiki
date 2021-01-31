@@ -46,6 +46,7 @@ Lorsque l'épreuve est passée, les personnages ayant réussis sont affichés en
 ## Attribuer du loot
 
 Permet d'attribuer des objets avec une description spécifique (champ libre) qui donne un bonus/malus à une caractéristique (esprit/corps/PV)
+Il n'y a actuellement pas de limite au nombre d'objets que peut posséder un personnage.
 
 ## Attribuer des tags
 
