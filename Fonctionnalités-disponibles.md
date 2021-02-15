@@ -26,7 +26,6 @@ En accédant à l'outil via le compte Admin, permet de rejoindre la page spécia
 Dans "Paramètres", possibilité de renseigner/modifier les points suivants :
  - Le nom de l'aventure
  - Adresse url qui est présentée sur la page principale (pour que les viewers voient l'url)
- - Une image url
  - Le nom de la première caractéristique (esprit/malin par défaut)
  - Le nom de la seconde caractéristique (corps/fort par défaut)
  - Enregistrer/détruire l'aventure
