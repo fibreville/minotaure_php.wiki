@@ -1,3 +1,10 @@
+# Résumé
+
+Minotaure (anciennement ATRPG) permet à un Maître du Jeu de faire une grande aventure avec beaucoup de joueurs.
+FibreTigre a écrit le prototype en PHP et l'a utilisé, puis plusieurs autres MJ continuent de proposer des aventures sur twitch.
+Il permet d'avoir une variété de joueurs (souvent un équilibre entre 2 stats), des PV, des équipements, des capitaines et des traîtres.
+
+
 # Résumé vidéo des fonctionnalités
 
 [![Voir la vidéo sur youtube](https://img.youtube.com/vi/XGU3_dczcNE/mqdefault.jpg)](https://youtu.be/XGU3_dczcNE)
